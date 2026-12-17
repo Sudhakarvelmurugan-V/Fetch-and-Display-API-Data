@@ -1,0 +1,65 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body{
+    padding: 10px;
+    background-color: rgb(232, 233, 235);
+}
+h1{
+   text-align: center;
+   margin-bottom: 20px;
+}
+#load {
+    text-align: center;
+    margin: 10px;
+    
+}
+.container{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+.card{
+    background-color: white;
+    border-radius: 10px;
+    width: 280px;
+    box-shadow: 0  5px 10px rgb(192, 185, 185);
+    padding: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.card:hover{
+    transform: translateY(-5px);
+}
+.card h3{
+    color: rgb(50, 51, 53);
+    margin-bottom: 7px;
+}
+.card p{
+    font-size: 15px;
+    margin-bottom: 4px;
+}
+
+@media(max-width: 1200px) {
+    .container{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+    .card{
+        width: 100%;
+    }
+}
+@media(max-width: 900px) {
+    .container{
+       display: grid;
+       grid-template-columns: repeat(1, 1fr);
+    }
+    .card{
+        width: 100%;
+    }
+}
